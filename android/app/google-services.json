@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076388954617",
+    "project_id": "mi-app-cochabamba",
+    "storage_bucket": "mi-app-cochabamba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076388954617:android:e99bb99fb7dfa5d200fd28",
+        "android_client_info": {
+          "package_name": "com.example.tienda_online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb6RHnLYrnqmCO0pQ9lrVhp7JgVI_MYoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
